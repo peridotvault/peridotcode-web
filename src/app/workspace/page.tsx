@@ -471,7 +471,7 @@ export default function WorkspacePage() {
             initial={{ x: -20, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
             transition={{ duration: 0.3 }}
-            className={`fixed md:sticky top-24 h-[calc(100vh-6rem)] w-64 md:w-56 flex-shrink-0 z-50 md:z-auto bg-white dark:bg-neutral-900 md:bg-transparent md:dark:bg-transparent border-r md:border-r-0 border-neutral-200 dark:border-neutral-800 p-6 md:p-0 transition-transform duration-300 ${
+            className={`fixed md:sticky top-24 h-[calc(100vh-6rem)] w-64 md:w-56 shrink-0 z-50 md:z-auto bg-white dark:bg-neutral-900 md:bg-transparent md:dark:bg-transparent border-r md:border-r-0 border-neutral-200 dark:border-neutral-800 p-6 md:p-0 transition-transform duration-300 ${
               mobileMenuOpen
                 ? "translate-x-0"
                 : "-translate-x-full md:translate-x-0"
